@@ -37,14 +37,14 @@ Top videos by all-time views (first run, no baseline yet):
 | Voiceover | 0 |
 | Editing | 0 |
 | Scheduled | 0 |
-| Published | 0 |
+| Published | 2 |
 
 ## Time
 
 |  | Hours |
 |---|---|
 | Spent on videos shipped this week | 0 h |
-| Average per published video | n/a |
+| Average per published video | 4.5 h |
 | Logged on videos still in production | 0 h |
 
-_Generated automatically in 2.6s from YouTube Data API and Notion._
+_Generated automatically in 1.9s from YouTube Data API and Notion. Manual version was estimated at 30 min. 1 automated run so far, about 0.5 h saved._

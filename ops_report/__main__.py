@@ -80,8 +80,9 @@ def main(argv=None):
     source = "DEMO fixture data (not real channel numbers)" if args.demo else "YouTube Data API and Notion"
     footer = f"Generated automatically in {elapsed:.1f}s from {source}."
     if saved_h is not None:
-        footer += (f" Manual version took {cfg['manual_minutes_per_report']} min."
-                   f" {runs} automated runs so far, about {saved_h} h saved.")
+        took = "was estimated at" if cfg.get("manual_minutes_is_estimate") else "took"
+        footer += (f" Manual version {took} {cfg['manual_minutes_per_report']} min."
+                   f" {runs} automated run{'s' if runs != 1 else ''} so far, about {saved_h} h saved.")
 
     md, html_doc = render.markdown(m, footer), render.html(m, footer)
     md_path, html_path = deliver.archive(md, html_doc, out_dir, today)

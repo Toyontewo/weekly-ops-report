@@ -35,6 +35,8 @@ Screenshot: `reports/demo/30-11-2026-weekly-ops-report.html` (replace with a rea
 
 **Time saved:** [ ] min/week x 52 = **[ ] hours/year**. The report footer tracks this live from `data/runs.csv`.
 
+> As of 30-11-2026 the manual baseline (30 min) and the per-video hours in Notion are estimates, not measurements. Either time one manual check and update `config.json`, or describe the figure as an estimate when publishing.
+
 ## What I'd offer a client
 
 The same pattern works for any small business whose operations live in Notion or Google Sheets and whose results live in another tool, such as Stripe, Shopify, a CRM or a booking system. Swap the two adapters, keep the snapshot, metrics and delivery layers. Typical build time: [ ] days.
