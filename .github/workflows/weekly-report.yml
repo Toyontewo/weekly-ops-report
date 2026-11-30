@@ -1,0 +1,53 @@
+name: Weekly ops report
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"   # Mondays 06:00 UTC = 07:00 Lagos (WAT)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (write report, send nothing, no snapshot)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write   # commits the snapshot, report and run log back
+
+concurrency:
+  group: weekly-ops-report
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Build and send report
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          YOUTUBE_CHANNEL_ID: ${{ vars.YOUTUBE_CHANNEL_ID }}
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          NOTION_DATA_SOURCE_ID: ${{ vars.NOTION_DATA_SOURCE_ID }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_APP_PASSWORD: ${{ secrets.SMTP_APP_PASSWORD }}
+          REPORT_TO: ${{ secrets.REPORT_TO }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: python -m ops_report ${{ inputs.dry_run && '--dry-run' || '' }}
+
+      - name: Commit snapshot and report
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name "ops-report-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data reports
+          git diff --cached --quiet || git commit -m "Weekly ops report $(date -u +%d-%m-%Y)"
+          git push

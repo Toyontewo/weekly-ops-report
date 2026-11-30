@@ -1,0 +1,138 @@
+{
+  "_note": "DEMO DATA for --demo mode and tests. Not real channel numbers.",
+  "taken_at": "2026-11-30T06:00:00+00:00",
+  "channel": {
+    "id": "UCdemo",
+    "title": "Clarity Ideas",
+    "subscribers": 1236,
+    "views": 90830,
+    "video_count": 24
+  },
+  "videos": {
+    "aB3dE5fG7hJ": {
+      "title": "Why Your Brain Loves Procrastination",
+      "published_at": "2026-11-25T15:00:00Z",
+      "views": 2140,
+      "likes": 85,
+      "comments": 10
+    },
+    "kL9mN1pQ3rS": {
+      "title": "The 2-Minute Rule, Explained",
+      "published_at": "2026-11-28T15:00:00Z",
+      "views": 860,
+      "likes": 34,
+      "comments": 4
+    },
+    "tU5vW7xY9zA": {
+      "title": "Dopamine Detox Is a Myth",
+      "published_at": "2026-10-14T15:00:00Z",
+      "views": 16480,
+      "likes": 659,
+      "comments": 82
+    },
+    "bC2dE4fG6hI": {
+      "title": "How to Stop Overthinking",
+      "published_at": "2026-09-30T15:00:00Z",
+      "views": 22900,
+      "likes": 916,
+      "comments": 114
+    },
+    "jK8lM0nO2pQ": {
+      "title": "Deep Work in 5 Steps",
+      "published_at": "2026-11-11T15:00:00Z",
+      "views": 5050,
+      "likes": 202,
+      "comments": 25
+    },
+    "rS4tU6vW8xY": {
+      "title": "The Zeigarnik Effect",
+      "published_at": "2026-11-18T15:00:00Z",
+      "views": 2410,
+      "likes": 96,
+      "comments": 12
+    }
+  },
+  "pipeline": {
+    "p1": {
+      "title": "Why Your Brain Loves Procrastination",
+      "stage": "Published",
+      "topic": "Psychology",
+      "publish_date": "2026-11-25",
+      "video_id": "aB3dE5fG7hJ",
+      "hours": 6.5,
+      "last_edited": "2026-11-25T16:00:00.000Z"
+    },
+    "p2": {
+      "title": "The 2-Minute Rule, Explained",
+      "stage": "Published",
+      "topic": "Productivity",
+      "publish_date": "2026-11-28",
+      "video_id": null,
+      "hours": 5,
+      "last_edited": "2026-11-28T16:00:00.000Z"
+    },
+    "p3": {
+      "title": "The Zeigarnik Effect",
+      "stage": "Published",
+      "topic": "Psychology",
+      "publish_date": "2026-11-18",
+      "video_id": "rS4tU6vW8xY",
+      "hours": 7,
+      "last_edited": "2026-11-18T16:00:00.000Z"
+    },
+    "p4": {
+      "title": "Deep Work in 5 Steps",
+      "stage": "Published",
+      "topic": "Productivity",
+      "publish_date": "2026-11-11",
+      "video_id": "jK8lM0nO2pQ",
+      "hours": 6,
+      "last_edited": "2026-11-11T16:00:00.000Z"
+    },
+    "p5": {
+      "title": "Sunk Cost Fallacy in Daily Life",
+      "stage": "Voiceover",
+      "topic": "Psychology",
+      "publish_date": "2026-12-03",
+      "video_id": null,
+      "hours": 2,
+      "last_edited": "2026-11-27T10:00:00.000Z"
+    },
+    "p6": {
+      "title": "Atomic Habits vs Tiny Habits",
+      "stage": "Editing",
+      "topic": "Productivity",
+      "publish_date": "2026-12-01",
+      "video_id": null,
+      "hours": 3,
+      "last_edited": "2026-11-19T10:00:00.000Z"
+    },
+    "p7": {
+      "title": "Why Rest Makes You Faster",
+      "stage": "Idea",
+      "topic": "Productivity",
+      "publish_date": null,
+      "video_id": null,
+      "hours": null,
+      "last_edited": "2026-11-10T10:00:00.000Z"
+    },
+    "p9": {
+      "title": "Decision Fatigue",
+      "stage": "Scripting",
+      "topic": "Psychology",
+      "publish_date": null,
+      "video_id": null,
+      "hours": 1.5,
+      "last_edited": "2026-11-15T10:00:00.000Z"
+    },
+    "p8": {
+      "title": "Parkinson's Law",
+      "stage": "Scripting",
+      "topic": "Productivity",
+      "publish_date": null,
+      "video_id": null,
+      "hours": 0.5,
+      "last_edited": "2026-11-29T10:00:00.000Z"
+    }
+  }
+}
