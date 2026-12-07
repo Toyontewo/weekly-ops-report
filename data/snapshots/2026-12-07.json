@@ -1,0 +1,46 @@
+{
+  "channel": {
+    "id": "UCG3VLB8lf5ysdkPVZwfcZvw",
+    "subscribers": 1,
+    "title": "Toyo Ntewo | AI Automation",
+    "video_count": 2,
+    "views": 57
+  },
+  "pipeline": {
+    "428b0f62-da6f-811d-86f3-d84518d0dade": {
+      "hours": 6,
+      "last_edited": "2026-11-30T15:29:00.000Z",
+      "publish_date": "2026-08-20",
+      "stage": "Published",
+      "title": "RAG Agent Tutorial: n8n + Pinecone + OpenAI (Full Walkthrough)",
+      "topic": null,
+      "video_id": "qaX96KjGckI"
+    },
+    "428b0f62-da6f-8182-b13e-c3778d51b5ba": {
+      "hours": 3,
+      "last_edited": "2026-11-30T15:29:00.000Z",
+      "publish_date": "2026-08-17",
+      "stage": "Published",
+      "title": "Email Sorting Automation using n8n and Gmail",
+      "topic": null,
+      "video_id": "wtMILWdk5ds"
+    }
+  },
+  "taken_at": "2026-12-07T17:56:12+00:00",
+  "videos": {
+    "qaX96KjGckI": {
+      "comments": 0,
+      "likes": 1,
+      "published_at": "2026-08-19T23:06:31Z",
+      "title": "RAG Agent Tutorial: n8n + Pinecone + OpenAI (Full Walkthrough)",
+      "views": 53
+    },
+    "wtMILWdk5ds": {
+      "comments": 0,
+      "likes": 0,
+      "published_at": "2026-08-17T14:01:25Z",
+      "title": "Email Sorting Automation using n8n and Gmail",
+      "views": 4
+    }
+  }
+}
